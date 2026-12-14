@@ -20,7 +20,7 @@ export class HomeComponent implements OnInit {
   ) { }
 
   ngOnInit(): void {
-    if(localStorage.getItem('token')!=null){
+    if(localStorage.getItem('token')!=null){//token exist in our local storage or not
       this.userService.checkToken().subscribe((response:any)=>{
         this.router.navigate(['/cafe/dashboard']);
       },(error:any)=>{

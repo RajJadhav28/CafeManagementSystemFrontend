@@ -5,7 +5,7 @@ import { Router } from '@angular/router';
   providedIn: 'root'
 })
 export class AuthService {
-
+//Token exist or not
   constructor(private router:Router) { }
 
   public isAuthenticated(): boolean{

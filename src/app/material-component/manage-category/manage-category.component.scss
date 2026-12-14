@@ -1,0 +1,44 @@
+mat-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+}
+
+.float-right {
+  margin-left: auto;
+}
+
+hr {
+  border: none;
+  margin: 8px 0;
+}
+
+mat-form-field {
+  width: 300px;
+}
+
+.responsive_table {
+  width: 100%;
+  max-height: 500px;
+  overflow: auto;
+}
+
+table {
+  width: 100%;
+}
+
+th.mat-header-cell,
+th.mat-mdc-header-cell,
+td.mat-cell,
+td.mat-mdc-cell {
+  text-align: left;
+}
+
+.mat-column-name {
+  width: 200px;
+}
+
+.mat-column-edit {
+  width: 100px;
+}

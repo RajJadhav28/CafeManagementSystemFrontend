@@ -43,9 +43,9 @@ export class LoginComponent implements OnInit {
     this.userService.login(data).subscribe((response:any)=>{
       this.ngxService.stop();
       this.dialogRef.close();
-      localStorage.setItem('token', response.token);
+      localStorage.setItem('token', response.token);//stores the token
       this.router.navigate(['/cafe/dashboard']);
-    },(error)=>{
+    },(error)=>{ 
       this.ngxService.stop();//Hides the loading spinner. You started it before the request, so you must stop it here too, otherwise the spinner stays forever
       if(error.error?.message){
         this.responseMessage= error.error?.message;//If the backend sent a message (for example { "message": "Email already exists" }), use that.
